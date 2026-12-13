@@ -1,0 +1,14 @@
+{
+  "name": "windows-game-control",
+  "description": "Claude skills for operating Windows games and fullscreen apps.",
+  "owner": {
+    "name": "Spec-DY"
+  },
+  "plugins": [
+    {
+      "name": "windows-game-control",
+      "source": "./plugins/windows-game-control",
+      "description": "Let Claude drive Windows games and fullscreen apps through cua-driver: screenshots, foreground clicks, and scancode keyboard / camera input."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "windows-game-control",
+  "version": "0.1.0",
+  "description": "Let Claude drive Windows games and fullscreen apps through cua-driver: screenshots, foreground clicks, and scancode keyboard / camera input.",
+  "author": {
+    "name": "Spec-DY"
+  }
+}
