@@ -2,7 +2,7 @@
   "name": "windows-game-control",
   "description": "Claude skills for operating Windows games and fullscreen apps.",
   "owner": {
-    "name": "Spec-DY"
+    "name": "bonorca"
   },
   "plugins": [
     {

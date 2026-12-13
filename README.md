@@ -15,7 +15,7 @@ It also carries field notes for Zenless Zone Zero (绝区零): verified inputs, 
 ## Install
 
 ```
-/plugin marketplace add Spec-DY/windows-game-control
+/plugin marketplace add bonorca/windows-game-control
 /plugin install windows-game-control@windows-game-control
 ```
 
